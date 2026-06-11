@@ -1,0 +1,4 @@
+build/
+dist/
+student_lan.spec
+teacher_lan.spec
